@@ -2,7 +2,7 @@
 
 **Things to keep in mind during an interview**
 
-### Common views
+## Common views
 
 - Always be calm, and answer the question that has been asked (An interview is not a high school term-end paper where you can write stories and get marks).
 - Always think in a positive direction, negative answers reflect your negative attitude towards things
@@ -13,6 +13,6 @@
 - Be optimistic and believe in yourself
 - BE HONEST, NEVER LIE
 
-Want to add more? or find something wrong? or want to give your views? 
+### Want to add more? or find something wrong? or want to give your views? 
 
 **Just create an issue with the title "Interview Discussion Day 1: My Views" and add your views in the description**
