@@ -13,4 +13,6 @@
 - Be optimistic and believe in yourself
 - BE HONEST, NEVER LIE
 
-Want to add more? 
+Want to add more? or find something wrong? or want to give your views? 
+
+**Just create an issue with the title "Interview Discussion Day 1: My Views" and add your views in the description**
